@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <!-- fontawesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- tw-cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body class="bg-black">
+    <!-- nav start -->
+    <div class="bg-gray-800 w-full p-3 flex items-center justify-between flex-wrap gap-2">
+        <h1 class="text-xl sm:text-2xl font-extrabold text-white">
+            <i class="fa-regular fa-message"></i>Chat <span class="text-yellow-400">Flix</span>
+        </h1>
+
+        <div class="flex items-center gap-4 text-xl">
+            <a href="./home.html" class="text-white"><i class="fa-regular fa-house"></i></a>
+            <a href="./chat.html" class="text-white"><i class="fa-regular fa-comment"></i></a>
+            <a href="./frnds.html" class="text-white"><i class="fa-solid fa-user-group"></i></a>
+        </div>
+
+        <div class="w-10 h-10 rounded-full border-2 border-yellow-400 relative">
+            <a href="./profile.html">
+                <img class="w-full h-full rounded-full object-cover" src="./images/johndoe.jpg" alt="">
+            </a>
+            <span class="text-xl absolute right-1 bottom-0 text-yellow-400 font-bold">•</span>
+        </div>
+    </div>
+    <!-- nav end -->
+
+    <!-- profile start -->
+    <div class="w-full flex justify-center p-3">
+        <div class="w-full max-w-4xl grad rounded-xl overflow-hidden">
+
+            <div class="w-full h-[180px] sm:h-[220px] relative">
+                <img class="h-full w-full object-cover" src="./images/profile-bg.jpg" alt="">
+                <div class="w-28 h-28 sm:w-50 sm:h-50 rounded-lg border-8 border-black absolute left-1/2 -translate-x-1/2 bottom-[-80px] overflow-hidden">
+                    <img class="w-full h-full object-cover" src="./images/johndoe.jpg" alt="">
+                </div>
+            </div>
+
+            <div class="pt-16 text-center space-y-3">
+                <h1 class="text-2xl sm:text-3xl mt-8 text-white font-bold">Elviz Dezzouza</h1>
+                <h2 class="text-sm sm:text-lg text-white">MEARN Developer</h2>
+            </div>
+
+            <div class="flex justify-center gap-10 mt-6 text-center">
+                <div>
+                    <h1 class="text-xl sm:text-2xl text-white font-bold">1984</h1>
+                    <h2 class="text-sm sm:text-lg text-gray-300">Followers</h2>
+                </div>
+                <div>
+                    <h1 class="text-xl sm:text-2xl text-white font-bold">1002</h1>
+                    <h2 class="text-sm sm:text-lg text-gray-300">Following</h2>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-3 mt-6 px-4">
+                <div class="bg-yellow-400 text-black text-sm sm:text-base px-4 py-2 rounded-lg hover:bg-slate-400">Edit Profile</div>
+                <div class="bg-yellow-400 text-black text-sm sm:text-base px-4 py-2 rounded-lg hover:bg-slate-400">Share Profile</div>
+                <div class="bg-yellow-400 text-black text-sm sm:text-base px-4 py-2 rounded-lg hover:bg-slate-400">Dashboard</div>
+                <div class="bg-yellow-400 text-black px-3 py-2 rounded-lg hover:bg-slate-400">
+                    <a href="./index.html"><i class="fa-solid fa-power-off"></i></a>
+                </div>
+            </div>
+
+            <div class="flex justify-center gap-10 mt-6 text-2xl">
+                <i class="fa-solid fa-table-cells text-yellow-400"></i>
+                <i class="fa-solid fa-user-tag text-white"></i>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-1 mt-4">
+                <img class="w-full h-full object-cover" src="./images/3.png" alt="">
+                <img class="w-full h-full object-cover" src="./images/signin-image.jpg" alt="">
+                <img class="w-full h-full object-cover" src="./images/Lion_d'Afrique.jpg" alt="">
+                <img class="w-full h-full object-cover" src="./images/johndoe.jpg" alt="">
+                <img class="w-full h-full object-cover" src="./images/Cat03.jpg" alt="">
+                <img class="w-full h-full object-cover" src="./images/dog.jpg" alt="">
+            </div>
+
+        </div>
+    </div>
+    <!-- profile end -->
+</body>
+
+</html>

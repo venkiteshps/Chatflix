@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Flix</title>
+
+    <!-- fontawesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+    <!-- tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body class="bg-black">
+
+    <!-- NAVBAR -->
+    <div class="bg-gray-800 w-full p-4 flex items-center justify-between flex-wrap gap-2">
+
+        <h1 class="text-xl sm:text-2xl font-extrabold text-white">
+            <i class="fa-regular fa-message"></i>
+            Chat <span class="text-yellow-400">Flix</span>
+        </h1>
+
+        <div class="hidden sm:flex border border-white rounded-lg p-2 items-center">
+            <i class="fa-solid fa-magnifying-glass text-white mr-2"></i>
+            <input class="bg-transparent text-white outline-none" placeholder="Explore">
+        </div>
+
+        <div class="flex items-center gap-3 text-xl">
+            <a href="./home.html" ><i class="fa-regular fa-house text-white"></i></a>
+            <a href="./chat.html"><i class="fa-regular fa-comment text-white"></i></a>
+            <a href="./frnds.html"><i class="text-yellow-400 fa-solid fa-user-group text-white"></i></a>
+
+            <a href="./profile.html">
+                <img src="./images/johndoe.jpg"
+                    class="w-10 h-10 rounded-full border-4 border-yellow-400 object-cover">
+            </a>
+        </div>
+    </div>
+
+<div class="w-full flex justify-center p-4">
+    <div class="w-full max-w-3xl grad rounded-xl p-4 space-y-4">
+
+        <h2 class="text-xl font-bold text-white">Friend Requests</h2>
+
+        <!-- request card 1-->
+        <div class="flex items-center justify-between bg-gray-900 p-3 rounded-lg flex-wrap gap-3">
+
+            <div class="flex items-center gap-3">
+                <img src="./images/Cat03.jpg"
+                    class="w-12 h-12 rounded-full object-cover">
+
+                <div>
+                    <h1 class="text-white font-semibold">Amal Jose</h1>
+                    <p class="text-gray-400 text-sm">2 mutual friends</p>
+                </div>
+            </div>
+
+            <div class="flex gap-2">
+                <button class="bg-yellow-400 text-black px-4 py-1 rounded-lg hover:bg-yellow-300">
+                    Accept
+                </button>
+                <button class="bg-gray-700 text-white px-4 py-1 rounded-lg hover:bg-gray-600">
+                    Decline
+                </button>
+            </div>
+
+        </div>
+
+        <!-- request card 2-->
+        <div class="flex items-center justify-between bg-gray-900 p-3 rounded-lg flex-wrap gap-3">
+
+            <div class="flex items-center gap-3">
+                <img src="./images/dog.jpg"
+                    class="w-12 h-12 rounded-full object-cover">
+
+                <div>
+                    <h1 class="text-white font-semibold">Roshan</h1>
+                    <p class="text-gray-400 text-sm">5 mutual friends</p>
+                </div>
+            </div>
+
+            <div class="flex gap-2">
+                <button class="bg-yellow-400 text-black px-4 py-1 rounded-lg hover:bg-yellow-300">
+                    Accept
+                </button>
+                <button class="bg-gray-700 text-white px-4 py-1 rounded-lg hover:bg-gray-600">
+                    Decline
+                </button>
+            </div>
+
+        </div>
+
+        <!-- request card 3-->
+        <div class="flex items-center justify-between bg-gray-900 p-3 rounded-lg flex-wrap gap-3">
+
+            <div class="flex items-center gap-3">
+                <img src="./images/Lion_d'Afrique.jpg"
+                    class="w-12 h-12 rounded-full object-cover">
+
+                <div>
+                    <h1 class="text-white font-semibold">Nivin</h1>
+                    <p class="text-gray-400 text-sm">1 mutual friend</p>
+                </div>
+            </div>
+
+            <div class="flex gap-2">
+                <button class="bg-yellow-400 text-black px-4 py-1 rounded-lg hover:bg-yellow-300">
+                    Accept
+                </button>
+                <button class="bg-gray-700 text-white px-4 py-1 rounded-lg hover:bg-gray-600">
+                    Decline
+                </button>
+            </div>
+
+        </div>
+        <!-- request card 4-->
+        <div class="flex items-center justify-between bg-gray-900 p-3 rounded-lg flex-wrap gap-3">
+
+            <div class="flex items-center gap-3">
+                <img src="./images/squirrel-animal-cute-rodents-47547.jpeg"
+                    class="w-12 h-12 rounded-full object-cover">
+
+                <div>
+                    <h1 class="text-white font-semibold">Sanjay</h1>
+                    <p class="text-gray-400 text-sm">1 mutual friend</p>
+                </div>
+            </div>
+
+            <div class="flex gap-2">
+                <button class="bg-yellow-400 text-black px-4 py-1 rounded-lg hover:bg-yellow-300">
+                    Accept
+                </button>
+                <button class="bg-gray-700 text-white px-4 py-1 rounded-lg hover:bg-gray-600">
+                    Decline
+                </button>
+            </div>
+
+        </div>
+        <!-- request card 5-->
+        <div class="flex items-center justify-between bg-gray-900 p-3 rounded-lg flex-wrap gap-3">
+
+            <div class="flex items-center gap-3">
+                <img src="./images/lamp.jpg"
+                    class="w-12 h-12 rounded-full object-cover">
+
+                <div>
+                    <h1 class="text-white font-semibold">Manas</h1>
+                    <p class="text-gray-400 text-sm">1 mutual friend</p>
+                </div>
+            </div>
+
+            <div class="flex gap-2">
+                <button class="bg-yellow-400 text-black px-4 py-1 rounded-lg hover:bg-yellow-300">
+                    Accept
+                </button>
+                <button class="bg-gray-700 text-white px-4 py-1 rounded-lg hover:bg-gray-600">
+                    Decline
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>    

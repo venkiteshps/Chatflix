@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatFlix</title>
+
+    <!-- fontawesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+    <!-- tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body class="bg-black text-white">
+
+    <div class="w-full min-h-screen flex items-center justify-center p-4">
+
+        <div class="grad w-full max-w-5xl flex flex-col lg:flex-row rounded-xl overflow-hidden">
+
+            <!-- LEFT -->
+            <div class="w-full lg:w-1/2 p-6">
+
+                <h1 class="text-3xl font-extrabold mb-6">
+                    <i class="fa-regular fa-message"></i> Chat
+                    <span class="text-yellow-400">Flix</span>
+                </h1>
+
+                <h2 class="text-2xl font-bold text-center mb-8">
+                    WELCOME BACK
+                </h2>
+
+                <form class="space-y-5">
+
+                    <!-- username -->
+                    <div class="relative">
+                        <i class="fa-solid fa-user absolute left-3 top-1/2 -translate-y-1/2"></i>
+                        <input type="text"
+                            placeholder="Username or Email"
+                            class="w-full pl-10 p-3 border border-white rounded-md bg-transparent">
+                    </div>
+
+                    <!-- password -->
+                    <div class="relative">
+                        <i class="fa-solid fa-lock absolute left-3 top-1/2 -translate-y-1/2"></i>
+                        <i class="fa-solid fa-eye-slash absolute right-3 top-1/2 -translate-y-1/2 cursor-pointer"></i>
+                        <input type="password"
+                            placeholder="Password"
+                            class="w-full pl-10 pr-10 p-3 border border-white rounded-md bg-transparent">
+                    </div>
+
+                    <!-- remember -->
+                    <div class="flex justify-between text-sm">
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox" class="scale-125">
+                            Remember Me
+                        </label>
+                        <a href="#" class="hover:underline">Forgot Password?</a>
+                    </div>
+
+                    <!-- login button -->
+                    <button
+                        class="w-full bg-yellow-400 text-black p-3 rounded-md font-semibold hover:bg-slate-300">
+                        <a href="./home.html">Log In</a>
+                    </button>
+                </form>
+
+                <p class="text-center my-4">OR</p>
+
+                <!-- social -->
+                <div class="flex justify-center gap-4">
+                    <button class="bg-yellow-400 text-black p-3 w-12 rounded-lg hover:bg-blue-600 hover:text-white">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </button>
+
+                    <button class="bg-yellow-400 text-black p-3 w-12 rounded-lg hover:bg-green-500 hover:text-white">
+                        <i class="fa-brands fa-google"></i>
+                    </button>
+
+                    <button class="bg-yellow-400 text-black p-3 w-12 rounded-lg hover:bg-gray-200">
+                        <i class="fa-brands fa-apple"></i>
+                    </button>
+                </div>
+
+                <p class="text-center mt-6 text-sm">
+                    New Here?
+                    <a href="./signup.html" class="text-gray-400 hover:underline">
+                        Create an Account
+                    </a>
+                </p>
+
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="hidden lg:block lg:w-1/2">
+                <img src="./images/login.jpg"
+                    class="h-full w-full object-cover"
+                    alt="login">
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
